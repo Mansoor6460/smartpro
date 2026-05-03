@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UOB Project Hub - Smart Proposal Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { font-family: 'Cairo', sans-serif; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        .tech-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%233b82f6' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-20 w-72 h-72 bg-white rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 bg-cyan-300 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center text-white mb-12">
+                <div class="inline-block px-6 py-2 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
+                    <span class="text-sm font-semibold">🎓 University of Bahrain</span>
+                </div>
+                <h1 class="text-6xl md:text-7xl font-black mb-6 leading-tight">
+                    UOB Project Hub
+                </h1>
+                <p class="text-2xl md:text-3xl font-light mb-4 opacity-90">
+                    Smart Proposal Management System
+                </p>
+                <p class="text-lg opacity-75 max-w-3xl mx-auto">
+                    A comprehensive web-based platform for managing graduation project proposals with AI-powered similarity detection and bilingual support
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Student Features -->
+                <div class="glass-card rounded-3xl p-8 feature-card transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 bg-blue-500 rounded-2xl flex items-center justify-center mr-4">
+                            <i class="fas fa-user-graduate text-2xl text-white"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-gray-800">Student Features</h2>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Secure login using university email</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Submit detailed project proposals</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Real-time status tracking</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">View similarity analysis</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Access announcements & deadlines</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">AI-powered chatbot support</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Dr Features -->
+                <div class="glass-card rounded-3xl p-8 feature-card transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 bg-purple-500 rounded-2xl flex items-center justify-center mr-4">
+                            <i class="fas fa-chalkboard-teacher text-2xl text-white"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-gray-800">Dr Features</h2>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Review proposals by college/specialization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Approve/reject with feedback</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Publish announcements & key dates</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Similarity threshold alerts</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-purple-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Control submission policies</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Abstract -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-gray-800 mb-12">
+                Abstract
+            </h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-3xl p-8 md:p-12 shadow-lg">
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        Managing graduation projects in universities can be a problem. It often relies on online forms and students have to wait a long time to get a response by email. Sometimes students even work on the topic, which is a waste of time for both students and their supervisors. This project is about creating a Smart Senior Project System. It is a website that makes it easier for students to send in their project ideas and for supervisors to review them.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        The system is easy to use. It works in two languages, Arabic and English. Students can log in with their university email, fill out a form, and see what is happening with their project idea in real time. Supervisors can look at project ideas that are related to their area of expertise, say yes or no to them, give feedback, and post dates or announcements. The system checks if project ideas are similar to ones that have already been done so students do not accidentally copy someone's work. There is also a chatbot that can answer questions right away. The system is hosted on the cloud so it can handle a lot of users. It is easy to use for everyone involved.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        The Smart Senior Project System makes things better by being easy to use, open, and smart. It helps students come up with project ideas and stops them from working on the same topic. It also helps universities in Bahrain to use technology in their work. The system helps students and teachers talk to each other easily and makes managing graduation projects more efficient and trustworthy. The Smart Senior Project System is a solution that can be used by many people and helps to make graduation project management better.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-gray-800 mb-12">
+                Problem Statement
+            </h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-3xl p-8 md:p-12 shadow-lg">
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        Students at the University of Bahrain currently submit their graduation project proposals through an online form and follow up by email. While this process works, it's not very efficient—responses can take two weeks or more. One major issue is that students submit their ideas without knowing whether similar projects already exist. In addition, supervisors sometimes don't receive all the necessary details, making it difficult to properly evaluate proposals. Deadlines can also be unclear, which affects the overall quality of the projects.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        To address these problems, the team developed the Smart Senior Project System—a full web application that streamlines proposal submission and includes a similarity-checking feature to help students choose more original topics. The system also allows students to track the status of their submitted proposals and receive feedback from supervisors. In addition, it includes a chatbot that provides instant guidance and answers to common questions, helping students navigate the process more easily.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Objectives -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-gray-800 mb-12">
+                 Project Objectives
+            </h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-3xl p-8 md:p-12 shadow-lg">
+                    <p class="text-gray-700 text-lg leading-relaxed mb-8">
+                        The objective of this project is to develop and deploy a smart, web-based graduation project proposal management system that enhances efficiency, ensures originality, as well as communication between students and supervisors. We are looking to change the paper-based and email-driven process to a centralized platform based on artificial intelligence, bilingual support, and cloud hosting. To deliver the project, the following objectives were mentioned:
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700 text-lg">A centralized platform for proposal submission and tracking.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700 text-lg">Offer bilingual support (Arabic and English) for inclusivity.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700 text-lg">AI-powered similarity detection to ensure originality.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700 text-lg">Give supervisors the ability to review proposals and provide structured feedback.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700 text-lg">Provide a chatbot to help provide instant access to student assistance.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700 text-lg">Communicate better with announcements and deadlines.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <span class="text-gray-700 text-lg">Provide scalable and reliable cloud hosting for scalability and reliability.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scope and Limitations -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-gray-800 mb-12">
+                Scope and Limitations
+            </h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-3xl p-8 md:p-12 shadow-lg border-l-4 border-orange-500">
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        This project covers the proposal management aspect in graduation projects. It pertains to submissions, reviews, originality detection, and communication, but does not include project development, grading, or evaluation. More advanced features including external learning system or mobile application integration are beyond the scope due to time and resource constraints.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Relevance/Significance -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-gray-800 mb-12">
+                 Relevance/Significance of the Project
+            </h2>
+            <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+                <!-- For Students -->
+                <div class="bg-gradient-to-br from-blue-500 to-blue-600 rounded-3xl p-8 text-white feature-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user-graduate text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">For Students</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Saves time on submitting proposals via one streamlined electronic form.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Allows to check the status of proposals instantly (approved, disapproved, awaiting decision).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Offers instant support through AI-based chatbot.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- For Doctors -->
+                <div class="bg-gradient-to-br from-purple-500 to-purple-600 rounded-3xl p-8 text-white feature-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-chalkboard-teacher text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">For Doctors</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Makes the process of reviewing proposals easier.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Helps to avoid topic overlap using a plagiarism checker.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Improves productivity by sorting proposals according to specialization.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- For the College -->
+                <div class="bg-gradient-to-br from-teal-500 to-teal-600 rounded-3xl p-8 text-white feature-card transition-all duration-300">
+                    <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-university text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6">For the College</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Improves quality/originality of the project.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Fosters innovations due to variety of project proposals.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-lg">Promotes digital transformation efforts in Bahrain.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Advantages -->
+    <section class="py-20 hero-pattern">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-gray-800 mb-16">
+                Technical Advantages
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center feature-card transition-all duration-300">
+                    <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-3xl flex items-center justify-center mx-auto mb-6 animate-float">
+                        <i class="fas fa-language text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Bilingual Support</h3>
+                    <p class="text-gray-600">Full Arabic and English interface support</p>
+                </div>
+
+                <div class="text-center feature-card transition-all duration-300">
+                    <div class="w-20 h-20 bg-gradient-to-br from-purple-500 to-pink-500 rounded-3xl flex items-center justify-center mx-auto mb-6 animate-float" style="animation-delay: 0.2s">
+                        <i class="fas fa-brain text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">AI-Powered</h3>
+                    <p class="text-gray-600">Advanced similarity analysis and chatbot</p>
+                </div>
+
+                <div class="text-center feature-card transition-all duration-300">
+                    <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-teal-500 rounded-3xl flex items-center justify-center mx-auto mb-6 animate-float" style="animation-delay: 0.4s">
+                        <i class="fas fa-magic text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">User Friendly</h3>
+                    <p class="text-gray-600">Simple and intuitive interface design</p>
+                </div>
+
+                <div class="text-center feature-card transition-all duration-300">
+                    <div class="w-20 h-20 bg-gradient-to-br from-orange-500 to-red-500 rounded-3xl flex items-center justify-center mx-auto mb-6 animate-float" style="animation-delay: 0.6s">
+                        <i class="fas fa-cloud text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Cloud-Based</h3>
+                    <p class="text-gray-600">Scalable and reliable hosting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="py-20 bg-gradient-to-br from-gray-900 to-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-white mb-12">
+                System Demonstration
+            </h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                    <video class="w-full" controls>
+                        <source src="part1.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <p class="text-center text-gray-400 mt-6 text-lg">
+                    Watch the complete system demonstration
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Technologies -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center mb-16">
+                Tools & Technologies
+            </h2>
+            <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-html5 text-3xl text-orange-500"></i>
+                    </div>
+                    <p class="text-sm font-semibold">HTML5</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-css3-alt text-3xl text-blue-500"></i>
+                    </div>
+                    <p class="text-sm font-semibold">CSS3</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-js text-3xl text-yellow-500"></i>
+                    </div>
+                    <p class="text-sm font-semibold">JavaScript</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-php text-3xl text-purple-500"></i>
+                    </div>
+                    <p class="text-sm font-semibold">PHP</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-database text-3xl text-blue-400"></i>
+                    </div>
+                    <p class="text-sm font-semibold">MySQL</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-robot text-3xl text-green-500"></i>
+                    </div>
+                    <p class="text-sm font-semibold">AI APIs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-gradient-to-br from-gray-900 to-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-white mb-16">
+                Project Team
+            </h2>
+            
+            <!-- Students -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-center text-blue-400 mb-8">Students</h3>
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- Student 1 -->
+                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 text-center feature-card transition-all duration-300">
+                        <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-user-graduate text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Mansoor Saleh Mohammed Al hamri</h4>
+                        <p class="text-gray-400 mb-4">ID: 20196460</p>
+                        <a href="mailto:20196460@stu.uob.edu.bh" class="text-blue-400 hover:text-blue-300 text-sm">
+                            20196460@stu.uob.edu.bh
+                        </a>
+                    </div>
+
+                    <!-- Student 2 -->
+                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 text-center feature-card transition-all duration-300">
+                        <div class="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-user-graduate text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Ali Ebrahim Alalwan</h4>
+                        <p class="text-gray-400 mb-4">ID: 202008716</p>
+                        <a href="mailto:202008716@stu.uob.edu.bh" class="text-blue-400 hover:text-blue-300 text-sm">
+                            202008716@stu.uob.edu.bh
+                        </a>
+                    </div>
+
+                    <!-- Student 3 -->
+                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 text-center feature-card transition-all duration-300">
+                        <div class="w-20 h-20 bg-gradient-to-br from-teal-500 to-teal-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-user-graduate text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Khalid Jassas Saleh</h4>
+                        <p class="text-gray-400 mb-4">ID: 202008213</p>
+                        <a href="mailto:202008213@stu.uob.edu.bh" class="text-blue-400 hover:text-blue-300 text-sm">
+                            202008213@stu.uob.edu.bh
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Supervisors -->
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold text-center text-purple-400 mb-8">Supervisors</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Supervisor -->
+                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 text-center feature-card transition-all duration-300">
+                        <div class="w-20 h-20 bg-gradient-to-br from-pink-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-chalkboard-teacher text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Dr. Hadeel AlObaidy</h4>
+                        <p class="text-gray-400">Supervisor</p>
+                    </div>
+
+                    <!-- Co-supervisor -->
+                    <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 text-center feature-card transition-all duration-300">
+                        <div class="w-20 h-20 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-chalkboard-teacher text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Dr. Taher Saleh</h4>
+                        <p class="text-gray-400">Co-supervisor</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Academic Info -->
+            <div class="mt-16 text-center">
+                <div class="inline-block bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl px-12 py-6">
+                    <p class="text-white text-xl font-bold">
+                        Academic Year: 2025/2026 | Semester: Second
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg py-8 text-white text-center">
+        <p class="text-lg font-semibold mb-2">UOB Project Hub</p>
+        <p class="text-sm opacity-75">© 2024 University of Bahrain. All rights reserved.</p>
+    </footer>
+</body>
+</html>
